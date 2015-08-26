@@ -33,7 +33,7 @@ This page will describe how to use the SleepDetection library.
 
 `this.startService(new Intent(this, SleepService.class));`
 
-**Receive the data**
+**Third, receive the data**
 
 This API will sample the result of the percentage of the sleep probability for every 30 seconds.
 To receive the probability. 
