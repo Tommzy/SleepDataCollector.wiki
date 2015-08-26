@@ -1,6 +1,6 @@
 This page will describe how to use the SleepDetection library.
 
-**First, in the file src/main/AndroidManifest.xml. **:
+*First, in the file src/main/AndroidManifest.xml. *:
 
 1. Add  permission: 
 
