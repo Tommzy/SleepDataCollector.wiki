@@ -90,7 +90,7 @@ public class main extends ActionBarActivity {
         setContentView(R.layout.activity_main);
         startSleepService();
     }
-public void startSleepService(){
+    public void startSleepService(){
         if (!isServiceRunning(this, SleepService.class)) {
             this.startService(new Intent(this, SleepService.class));
             this.startService(new Intent(this,SleepDetectService.class));
