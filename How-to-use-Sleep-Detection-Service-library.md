@@ -82,7 +82,8 @@ This page will describe how to use the SleepDetection library.
 
 The example code below shows main Activity start SleepService and SleepDetectionService
 
-public class main extends ActionBarActivity {
+'public class main extends ActionBarActivity {'
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -96,7 +97,7 @@ public class main extends ActionBarActivity {
             this.startService(new Intent(this,SleepDetectService.class));
         }
     }
-}
+'}'
 
 **Third, receive the data**
 
@@ -104,26 +105,34 @@ This API will sample the result of the percentage of the sleep probability for e
 To receive the probability. 
 
 
-private final BroadcastReceiver recieveFromSleepService = new BroadcastReceiver() {
-        @Override
-        public void onReceive(Context context, Intent intent) {
-            String action = intent.getAction();
-            String durationData;
-            String probData;
-            int sleepDuration;
-            int probability;
+`private final BroadcastReceiver recieveFromSleepService = new BroadcastReceiver() {`
 
-            //take the raw data and save it locally
-            if (action.equals("SleepData")) {
-                Bundle extras = intent.getExtras();
-                try {
-                    durationData= extras.getString("Duration");
-                    probData= extras.getString("Probability");
-                    sleepDuration= Integer.parseInt("durationData");
-                    probability= Integer.parseInt("probData");
-                } catch (Exception e) {
-                    e.printStackTrace();
-                }
-            }
-        }
-    };
+        `@Override`
+
+        `public void onReceive(Context context, Intent intent) {`
+
+            `String action = intent.getAction();`
+
+            `String durationData;`
+
+            `String probData;`
+
+            `int sleepDuration;`
+
+            `int probability;`
+
+
+            `//take the raw data and save it locally`
+            `if (action.equals("SleepData")) {`
+                `Bundle extras = intent.getExtras();`
+                `try {`
+                    `durationData= extras.getString("Duration");`
+                    `probData= extras.getString("Probability");`
+                    `sleepDuration= Integer.parseInt("durationData");`
+                    `probability= Integer.parseInt("probData");`
+                `} catch (Exception e) {`
+                    `e.printStackTrace();`
+                `}`
+            `}`
+        `}`
+    `};`
