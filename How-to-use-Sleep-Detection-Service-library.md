@@ -84,7 +84,6 @@ The example code below shows main Activity start SleepService and SleepDetection
 
 `public class main extends ActionBarActivity {`
 
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -97,7 +96,9 @@ The example code below shows main Activity start SleepService and SleepDetection
             this.startService(new Intent(this,SleepDetectService.class));
         }
     }
+
 `}`
+
 
 **Third, receive the data**
 
