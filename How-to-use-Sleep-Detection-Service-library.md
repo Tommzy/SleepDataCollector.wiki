@@ -81,7 +81,8 @@ This page will describe how to use the SleepDetection library.
 `this.startService(new Intent(this, SleepService.class));`
 
 The example code below shows main Activity start SleepService and SleepDetectionService
-`public class main extends ActionBarActivity {
+
+public class main extends ActionBarActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -94,7 +95,7 @@ The example code below shows main Activity start SleepService and SleepDetection
             this.startService(new Intent(this,SleepDetectService.class));
         }
     }
-}`
+}
 
 **Third, receive the data**
 
