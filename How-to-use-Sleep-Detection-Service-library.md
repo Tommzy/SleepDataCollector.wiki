@@ -83,7 +83,6 @@ This page will describe how to use the SleepDetection library.
 The example code below shows main Activity start SleepService and SleepDetectionService
 
 public class main extends ActionBarActivity {
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
