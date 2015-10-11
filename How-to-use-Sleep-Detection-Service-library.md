@@ -82,20 +82,21 @@ This page will describe how to use the SleepDetection library.
 
 The example code below shows main Activity start SleepService and SleepDetectionService
 
-`public class main extends ActionBarActivity {`
-    `@Override`
-    `protected void onCreate(Bundle savedInstanceState) {`
-        `super.onCreate(savedInstanceState);`
-        `setContentView(R.layout.activity_main);`
-        `startSleepService();`
-    `}`
-    `public void startSleepService(){`
-        `if (!isServiceRunning(this, SleepService.class)) {`
-            `this.startService(new Intent(this, SleepService.class));`
-            `this.startService(new Intent(this,SleepDetectService.class));`
-        `}`
-    `}`
-`}`
+public class main extends ActionBarActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        startSleepService();
+    }
+public void startSleepService(){
+        if (!isServiceRunning(this, SleepService.class)) {
+            this.startService(new Intent(this, SleepService.class));
+            this.startService(new Intent(this,SleepDetectService.class));
+        }
+    }
+}
 
 
 **Third, receive the data**
