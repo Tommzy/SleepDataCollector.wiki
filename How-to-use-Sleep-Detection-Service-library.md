@@ -101,7 +101,7 @@ public class main extends ActionBarActivity {
 **Third, receive the data**
 
 This API will sample the result of the percentage of the sleep probability for every 30 seconds.
-To receive the probability. `
+To receive the probability. 
 
 
 `private final BroadcastReceiver recieveFromSleepService = new BroadcastReceiver() {`
